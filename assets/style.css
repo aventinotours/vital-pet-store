@@ -121,6 +121,10 @@ details p{color:var(--muted);padding-bottom:16px}
 /* guides */
 .guide{text-decoration:none;transition:transform .15s}
 .guide:hover{transform:translateY(-3px)}
+.gact{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.guide .more{text-decoration:none}
+.guide .more.dl{background:var(--soft);padding:6px 12px;border-radius:999px;font-size:.88rem}
+.guide .more.dl:hover{background:var(--brand);color:#fff}
 .guide .more{font-weight:700;color:var(--brand);display:inline-flex;gap:6px;align-items:center}
 
 /* visit */
