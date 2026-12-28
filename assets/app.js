@@ -1,7 +1,7 @@
 /* Vital Pet Store: configuración y comportamiento.
    Para cambiar teléfono, horarios o mensajes, edita solo el bloque CONFIG. */
 const CONFIG = {
-  whatsapp: "573186471772",
+  whatsapp: "573007181944",
   hours: { // 0 = domingo. Formato 24 h
     1: [9, 20], 2: [9, 20], 3: [9, 20], 4: [9, 20], 5: [9, 20], 6: [9, 14]
   },
